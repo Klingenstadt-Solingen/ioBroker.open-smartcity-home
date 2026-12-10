@@ -50,7 +50,7 @@ class OpenSmartCityHome extends utils.Adapter {
   constructor(options = {}) {
     super({
       ...options,
-      name: "open-smart-city-home"
+      name: "open-smartcity-home"
     });
     this.on("ready", this.onReady.bind(this));
     this.on("unload", this.onUnload.bind(this));
