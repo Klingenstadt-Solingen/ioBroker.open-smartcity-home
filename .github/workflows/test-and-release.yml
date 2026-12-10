@@ -35,6 +35,8 @@ jobs:
           lint: true
 
   # Runs adapter tests on all supported node versions and OSes
+  # The integration test installs js-controller "dev", so @iobroker/testing must be kept current
+  # or the harness fails to boot (iobroker.json ENOENT). Bumped to 6.x on 2026-12-10 for that reason.
   adapter-tests:
     if: contains(github.event.head_commit.message, '[skip ci]') == false
 

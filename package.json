@@ -35,7 +35,7 @@
     "@iobroker/adapter-dev": "^1.5.0",
     "@iobroker/dev-server": "^0.8.0",
     "@iobroker/eslint-config": "^2.2.0",
-    "@iobroker/testing": "^5.2.2",
+    "@iobroker/testing": "^6.3.4",
     "@tsconfig/node24": "^24.0.4",
     "@types/iobroker": "npm:@iobroker/types@^7.1.0",
     "@types/node": "^24.10.11",
@@ -82,7 +82,7 @@
     "translate": "translate-adapter",
     "release": "release-script",
     "dev-server": "dev-server",
-    "prepare": "npm run build"
+    "prepublishOnly": "npm run build"
   },
   "bugs": {
     "url": "https://github.com/Klingenstadt-Solingen/ioBroker.open-smartcity-home/issues"
